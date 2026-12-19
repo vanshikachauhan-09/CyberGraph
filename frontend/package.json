@@ -1,0 +1,14 @@
+{
+  "name": "cybergraph-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CyberGraph interactive React dashboard using Cytoscape.js, Chart.js/Recharts-compatible charts, and Lucide icons. Note: served directly via FastAPI using vendored ES modules so it runs out-of-the-box without requiring Node.js.",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "cytoscape": "^3.30.2",
+    "chart.js": "^4.4.4",
+    "lucide": "^0.447.0",
+    "htm": "^3.1.1"
+  }
+}
